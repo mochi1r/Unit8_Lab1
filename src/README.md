@@ -27,4 +27,4 @@ I reviewed the sumRange method and corrected its logic according to the required
 
 ## Overall Reflection
 
-This lab was fun and challenging. I learned to upload code to GitHub which was new and exciting. I have seen coders do this exact thing but never done it myself. I also learned about commiting and pushing to those repositories. Overall it was very helpful and a test to my learning.
+This lab was fun and very challenging. I learned to upload code to GitHub which was new and exciting. I have seen coders do this exact thing but never done it myself. I also learned about commiting and pushing to those repositories. Overall it was very helpful and a test to my learning.
