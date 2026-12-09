@@ -2,10 +2,10 @@
 # BuggyProgram Lab
 
 ## Student Name
-Jessica
+Jess S.
 
 ## GitHub Repository URL
-[Paste Your GitHub Repository URL]
+https://github.com/mochi1r/Unit8_Lab1.git
 
 ## Task 1: getGrade
 
@@ -27,4 +27,4 @@ I reviewed the sumRange method and corrected its logic according to the required
 
 ## Overall Reflection
 
-This lab helped me practice debugging Java programs and using JUnit tests to find problems. I learned how to identify errors in conditional statements, array loops, and loop boundaries. I also practiced using Git and GitHub to save my work through multiple commits. Testing each task helped me understand why it is important to check that a program works as expected before submitting it.
+This lab was fun and challenging. I learned to upload code to GitHub which was new and exciting. I have seen coders do this exact thing but never done it myself. I also learned about commiting and pushing to those repositories. Overall it was very helpful and a test to my learning.
